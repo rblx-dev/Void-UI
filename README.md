@@ -2,7 +2,6 @@ Void UI is a **COMPLETELY FREE** script hub. I have been updating it and working
 
 It contains:
 - 4 admin scripts (the 2nd admin script is a backdoor scanner, made by me)
-- Selected scripts for 21 games
-- 1 backdoor scanner
+- Selected scripts for 24 games
 - 12 serverside scripts
-- 13 FE scripts (a few made by me)
+- 15 FE scripts (a few made by me)
