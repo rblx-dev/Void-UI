@@ -2155,10 +2155,10 @@ function RayfieldLibrary:CreateWindow(Settings)
 
 	LoadingFrame.Version.TextTransparency = 1
 	LoadingFrame.Title.Text = Settings.LoadingTitle or "Void UI"
-	LoadingFrame.Subtitle.Text = Settings.LoadingSubtitle or "By @MNF_YouTube"
+	LoadingFrame.Subtitle.Text = Settings.LoadingSubtitle or "By @MNF_YouTube - hate StorageHolder6755"
 
 	if Settings.LoadingTitle ~= "Void UI" then
-		LoadingFrame.Version.Text = "Written by @MNF_YouTube"
+		LoadingFrame.Version.Text = "Written by @MNF_YouTube - hate StorageHolder6755"
 	end
 
 	if Settings.Icon and Settings.Icon ~= 0 and Topbar:FindFirstChild('Icon') then
