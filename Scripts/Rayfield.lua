@@ -2155,10 +2155,10 @@ function RayfieldLibrary:CreateWindow(Settings)
 
 	LoadingFrame.Version.TextTransparency = 1
 	LoadingFrame.Title.Text = Settings.LoadingTitle or "Void UI"
-	LoadingFrame.Subtitle.Text = Settings.LoadingSubtitle or "By @MNF_YouTube - hate StorageHolder6755"
+	LoadingFrame.Subtitle.Text = Settings.LoadingSubtitle or "By @MNF_YouTube"
 
 	if Settings.LoadingTitle ~= "Void UI" then
-		LoadingFrame.Version.Text = "Written by @MNF_YouTube - hate StorageHolder6755"
+		LoadingFrame.Version.Text = "Written by @MNF_YouTube"
 	end
 
 	if Settings.Icon and Settings.Icon ~= 0 and Topbar:FindFirstChild('Icon') then
@@ -2204,8 +2204,8 @@ function RayfieldLibrary:CreateWindow(Settings)
 				task.wait(math.random(180, 600))
 				if rayfieldDestroyed then break end
 				RayfieldLibrary:Notify({
-					Title = "Rayfield Interface",
-					Content = "Enjoying this UI library? Find it at sirius.menu/discord",
+					Title = "Void UI",
+					Content = "Enjoying the UI? Upvote it on the hoster you found it on!",
 					Duration = 7,
 					Image = 4370033185,
 				})
