@@ -7,7 +7,7 @@
 	iRay   | Programming
 	Max    | Programming
 	Damian | Programming
-	MNF	   | Modifications     <-- NOT AFFILIATED WITH SIRIUS IN ANY WAY, SHAPE OR FORM. THIS UI WAS TAKEN AND MODIFIED FROM sirius.menu/rayfield, AN OPEN SOURCE UI.
+	MNF	   | Modifications     <-- NOT AFFILIATED WITH SIRIUS IN ANY WAY, SHAPE OR FORM. THIS UI WAS TAKEN AND MODIFIED FROM sirius.menu/rayfield, AN OPEN SOURCE UI LIBRARY.
 
 
 ]]
