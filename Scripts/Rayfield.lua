@@ -7,7 +7,7 @@
 	iRay   | Programming
 	Max    | Programming
 	Damian | Programming
-	MNF	   | Modifications     <-- NOT AFFILIATED WITH SIRIUS IN ANY WAY, SHAPE OR FORM. THIS UI WAS TAKEN AND MODIFIED FROM sirius.menu/rayfield, AN OPEN SOURCE UI LIBRARY.
+	ZeroZX | Modifications     <-- NOT AFFILIATED WITH SIRIUS IN ANY WAY, SHAPE OR FORM. THIS UI WAS TAKEN AND MODIFIED FROM sirius.menu/rayfield, AN OPEN SOURCE UI LIBRARY.
 
 
 ]]
@@ -1962,10 +1962,10 @@ function RayfieldLibrary:CreateWindow(Settings)
 
 	LoadingFrame.Version.TextTransparency = 1
 	LoadingFrame.Title.Text = Settings.LoadingTitle or "Void UI"
-	LoadingFrame.Subtitle.Text = Settings.LoadingSubtitle or "Scripted by @MNF_YouTube"
+	LoadingFrame.Subtitle.Text = Settings.LoadingSubtitle or "Scripted by ZeroZXT"
 
 	if Settings.LoadingTitle ~= "Void UI" then
-		LoadingFrame.Version.Text = "By @MNF_YouTube"
+		LoadingFrame.Version.Text = "By ZeroZXT"
 	end
 
 	if Settings.Icon and Settings.Icon ~= 0 and Topbar:FindFirstChild('Icon') then
